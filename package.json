@@ -1,0 +1,18 @@
+{
+  "name": "acme-users",
+  "version": "1.0.0",
+  "description": "Sample service of the example team acme: a small Express API.",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
